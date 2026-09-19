@@ -1,17 +1,10 @@
-import psycopg2
+from src.db.postgres import get_connection
 from src.api.fetch_papers import fetch_cs_papers
 
-conn = psycopg2.connect(
-    dbname="RagDb",
-    user="postgres",
-    password="Ashishgarg22#",
-    host="localhost",
-    port="5432"
-)
-
+conn = get_connection()
 cur = conn.cursor()
 
-papers = fetch_cs_papers(limit=100)
+papers = fetch_cs_papers(limit=1500)
 
 for p in papers:
     cur.execute("""

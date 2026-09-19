@@ -1,5 +1,34 @@
 venv/
 __pycache__/
+*.pyc
+
+# Environment & Secrets
 .env
-config/.env
+src/config/.env
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Generated binary indices (rebuild with scripts)
+src/embeddings/data/*.bin
+src/embeddings/data/*.npy
+src/embeddings/data/*.pkl
+
+# Word documents (generated, not source)
+*.docx
+
+# LaTeX aux files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Debug / scratch outputs
+rag_prompt_debug.txt
+prose_extract*.txt
+out.txt
+models.txt
+
+# OS
+.DS_Store
+Thumbs.db

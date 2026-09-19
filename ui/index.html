@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSEARCH — Graph-Augmented Research Intelligence</title>
+    <meta name="description" content="Decode the frontier of science with RSEARCH — a Graph-Augmented LLM Engine for structural research intelligence.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Vis.js Network -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+                <span class="logo-text">R<span class="logo-accent">SEARCH</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="http://localhost:8000/docs" target="_blank" class="nav-link">API Docs</a>
+            </div>
+            <a href="http://localhost:8000/docs" target="_blank" class="btn primary nav-cta">
+                <i class="fa-solid fa-terminal"></i> API
+            </a>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <header class="hero" id="hero-section">
+        <!-- Animated Background Blobs -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+
+        <!-- Floating particles canvas -->
+        <canvas id="particle-canvas"></canvas>
+
+        <div class="hero-content">
+            <!-- Badge -->
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <i class="fa-solid fa-bolt"></i> Powered by GNN + RAG + Gemini
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="hero-title">
+                Decode the<br>
+                <span class="gradient-text">Frontier of Science</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                A Graph-Augmented LLM engine that retrieves, connects, and synthesizes<br>
+                research papers at the speed of thought.
+            </p>
+
+            <!-- Search Bar -->
+            <div class="search-wrapper">
+                <div class="search-container" id="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Enter a research hypothesis or topic..." autocomplete="off">
+                    <button id="search-btn" class="btn primary">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Analyze Now
+                    </button>
+                </div>
+
+                <!-- Suggestion Chips -->
+                <div class="suggested-topics" id="suggested-topics">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="stats-row" id="features">
+                <div class="stat-item">
+                    <span class="stat-value">50ms</span>
+                    <span class="stat-label">Avg. Retrieval</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value">GNN</span>
+                    <span class="stat-label">Citation Graphs</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value">Dual</span>
+                    <span class="stat-label">FAISS + pgvector</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value">Multi-Task</span>
+                    <span class="stat-label">Fusion Ranking</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================== HOW IT WORKS ======================== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-inner">
+            <div class="section-label">
+                <i class="fa-solid fa-diagram-project"></i> Pipeline
+            </div>
+            <h2 class="section-title">How RSEARCH Works</h2>
+            <p class="section-subtitle">Four intelligent stages transform your hypothesis into structured research insight.</p>
+
+            <div class="features-grid">
+
+                <div class="feature-card" style="--delay: 0s">
+                    <div class="feature-icon icon-blue">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                    <h3>Graph Construction</h3>
+                    <p>Citation relationships are modelled as a heterogeneous graph. GNN layers propagate semantic signals across connected papers.</p>
+                    <div class="feature-tag">GNN · PyTorch Geometric</div>
+                </div>
+
+                <div class="feature-card" style="--delay: 0.1s">
+                    <div class="feature-icon icon-purple">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>Hybrid Vector Retrieval</h3>
+                    <p>Dual-index search across FAISS (in-memory ANN) and pgvector (persistent embeddings) returns the most semantically aligned papers.</p>
+                    <div class="feature-tag">FAISS · pgvector · Cosine Sim</div>
+                </div>
+
+                <div class="feature-card" style="--delay: 0.2s">
+                    <div class="feature-icon icon-green">
+                        <i class="fa-solid fa-ranking-star"></i>
+                    </div>
+                    <h3>Fusion Ranking</h3>
+                    <p>A multi-task GNN re-ranks candidates using semantic similarity, citation authority, and graph centrality in a unified score.</p>
+                    <div class="feature-tag">Reciprocal Rank Fusion</div>
+                </div>
+
+                <div class="feature-card" style="--delay: 0.3s">
+                    <div class="feature-icon icon-amber">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>AI Synthesis</h3>
+                    <p>Gemini streams a context-grounded synthesis over the top retrieved papers — with inline citations and structured reasoning.</p>
+                    <div class="feature-tag">Gemini · Streaming SSE</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== RESULTS DASHBOARD ======================== -->
+    <main class="container hidden" id="results-container">
+
+        <!-- Header Row -->
+        <div class="dashboard-header">
+            <div class="dashboard-header-left">
+                <a href="#" class="back-link" id="new-search-btn">
+                    <i class="fa-solid fa-arrow-left"></i> New Search
+                </a>
+                <h2 class="dashboard-title">Results for: "<span id="header-query-text"></span>"</h2>
+            </div>
+            <div class="dashboard-meta">
+                <span class="meta-badge"><i class="fa-solid fa-bolt"></i> Live</span>
+            </div>
+        </div>
+
+        <!-- 2-Column Grid -->
+        <div class="dashboard-grid">
+
+            <!-- Left Column: AI Research Synthesis -->
+            <section class="ai-summary-card">
+                <div class="card-header">
+                    <h3><i class="fa-solid fa-robot"></i> AI Research Synthesis</h3>
+                    <span class="gemini-badge">Gemini</span>
+                </div>
+                <div class="card-body" id="ai-summary-content">
+                    <!-- Streaming AI synthesis injected here -->
+                </div>
+            </section>
+
+            <!-- Right Column: Top Context -->
+            <section class="context-column">
+                <div class="feed-header">
+                    <h3><i class="fa-solid fa-file-lines"></i> Top Retrieved Context</h3>
+                </div>
+                <div class="papers-wrapper" id="papers-container"></div>
+            </section>
+
+        </div>
+        
+        <!-- Bottom Row: Citation Graph -->
+        <section class="citation-graph-section" style="margin-top: 30px;">
+            <div class="feed-header">
+                <h3><i class="fa-solid fa-project-diagram"></i> Predicted Citation Network</h3>
+            </div>
+            <div id="citation-network-container" class="card" style="height: 400px; width: 100%; border: 1px solid var(--border-color); border-radius: 12px; background: rgba(255,255,255,0.02);"></div>
+        </section>
+        
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" id="footer-section">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+                <span class="logo-text">R<span class="logo-accent">SEARCH</span></span>
+            </div>
+            <p class="footer-tagline">Graph-Augmented LLM Engine for Structural Research Intelligence.</p>
+            <div class="footer-links">
+                <a href="http://localhost:8000/docs" target="_blank"><i class="fa-solid fa-book"></i> API Docs</a>
+                <a href="http://localhost:8000/redoc" target="_blank"><i class="fa-solid fa-code"></i> ReDoc</a>
+            </div>
+            <p class="footer-copy">© 2025 RSEARCH · Anurag Mishra · MIT License</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

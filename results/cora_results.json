@@ -1,0 +1,91 @@
+{
+  "run_info": {
+    "timestamp": "2026-04-01T10:04:04.083086",
+    "device": "cpu",
+    "epochs": 200,
+    "seed": 42,
+    "dataset": "CORA (Planetoid)",
+    "nodes": 2708,
+    "edges": 10556,
+    "feature_dim": 1433,
+    "regression_target": "normalized in-degree"
+  },
+  "cora_results": {
+    "FFN": {
+      "AUC": 0.778,
+      "Acc": 0.7137,
+      "Prec": 0.7098,
+      "Rec": 0.7232,
+      "F1": 0.7164
+    },
+    "GCN": {
+      "AUC": 0.9415,
+      "Acc": 0.9038,
+      "Prec": 0.9168,
+      "Rec": 0.8882,
+      "F1": 0.9023
+    },
+    "GraphSAGE": {
+      "AUC": 0.9207,
+      "Acc": 0.8592,
+      "Prec": 0.8752,
+      "Rec": 0.8379,
+      "F1": 0.8562
+    },
+    "GAT": {
+      "AUC": 0.9374,
+      "Acc": 0.8796,
+      "Prec": 0.8847,
+      "Rec": 0.873,
+      "F1": 0.8788
+    },
+    "MultiTask": {
+      "AUC": 0.8906,
+      "Acc": 0.819,
+      "Prec": 0.8423,
+      "Rec": 0.7848,
+      "F1": 0.8126,
+      "MSE_before": 0.2766,
+      "MSE_after": 0.0003
+    }
+  },
+  "our_results": {
+    "FFN": {
+      "AUC": 0.9488,
+      "Acc": 0.7996,
+      "Prec": 0.7953,
+      "Rec": 0.8055,
+      "F1": 0.8004
+    },
+    "GCN": {
+      "AUC": 0.8874,
+      "Acc": 0.8015,
+      "Prec": 0.7869,
+      "Rec": 0.8306,
+      "F1": 0.8082
+    },
+    "GraphSAGE": {
+      "AUC": 0.9074,
+      "Acc": 0.8361,
+      "Prec": 0.8249,
+      "Rec": 0.8496,
+      "F1": 0.8371
+    },
+    "GAT": {
+      "AUC": 0.7926,
+      "Acc": 0.5592,
+      "Prec": 0.5317,
+      "Rec": 0.9926,
+      "F1": 0.6929
+    },
+    "MultiTask": {
+      "AUC": 0.9096,
+      "Acc": 0.8352,
+      "Prec": 0.8407,
+      "Rec": 0.827,
+      "F1": 0.8338,
+      "MSE_before": 23.75,
+      "MSE_after": 4.96
+    }
+  }
+}

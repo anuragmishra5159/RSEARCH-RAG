@@ -1,0 +1,1 @@
+MoleculeNet is a large-scale benchmark designed for molecular machine learning [1]. It functions by incorporating multiple public datasets, specific metrics, various featurizations, and a range of learning algorithms to evaluate performance in the molecular domain [1].

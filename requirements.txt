@@ -1,3 +1,41 @@
+# ── Core ──────────────────────────────────────────────
 requests
-psycopg2-binary
 python-dotenv
+
+# ── Database ──────────────────────────────────────────
+psycopg2-binary
+
+# ── Data Processing ───────────────────────────────────
+numpy
+pandas
+scikit-learn
+
+# ── Deep Learning ─────────────────────────────────────
+torch
+torchvision
+
+# ── Graph Neural Networks ─────────────────────────────
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+
+# ── Embeddings / NLP ──────────────────────────────────
+transformers
+sentence-transformers
+
+# ── Vector Search ─────────────────────────────────────
+faiss-cpu
+
+# ── Visualization ─────────────────────────────────────
+matplotlib
+seaborn
+
+# ── API Integration ─────────────────────────────────────
+fastapi
+uvicorn
+
+# ── LLM Integration (choose one) ──────────────────────
+openai
+google-generativeai
